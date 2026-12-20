@@ -1,16 +1,16 @@
-# 41serum lab · Mac 与 Windows 1.9.22
+# 41serum lab · Mac 与 Windows 1.9.25
 
 **41serum lab 可以从音频采样中提取音色特征，在 Serum 2 中重建相近的音色，并导出可编辑的预置。**
 
 拖入一段采样，就能生成 Serum 2 预置和配套 MIDI。你可以试听不同版本、比较相似度，再用自己的旋律演奏这个音色。
 
-[免登录下载页](https://github.com/chensy411/41serum-lab-downloads/releases/tag/v1.9.22) · 展开 Assets，选择对应 ZIP。Source code 仅为本下载页资料。
+[免登录下载页](https://github.com/chensy411/41serum-lab-downloads/releases/tag/v1.9.25) · 展开 Assets，选择对应 ZIP。Source code 仅为本下载页资料。
 
-[下载中文安装与使用手册](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.22/41serum-lab-1.9.22-Guide-ZH.txt)
+[下载中文安装与使用手册](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.25/41serum-lab-1.9.25-Guide-ZH.txt)
 
 ## Windows · Cubase 原生插件
 
-[下载 Windows x64 VST3 Beta 8](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.22/41serum-lab-1.9.22-Windows-x64-VST3-Beta8.zip)
+[下载 Windows x64 VST3 Beta 9](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.25/41serum-lab-1.9.25-Windows-x64-VST3-Beta9.zip)
 
 1. 先确认 Serum 2 VST3 已在 Cubase 授权并能发声。保存工程后退出 Cubase，完整解压 ZIP，查看 00-Start.txt。
 2. 可双击 Check-Render.cmd 检查独立渲染。PASS 只表示渲染成功，音色相似度需在插件内查看。
@@ -32,8 +32,8 @@
 
 ## Mac · 原生插件
 
-- **Cubase** 用 [Mac VST3 Beta](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.14/41serum-lab-1.9.14-Mac-VST3-Beta.zip)。已通过 Cubase 12、14 自带扫描器检查，尚未完成完整工程测试。支持拖入文件，暂不支持直接录轨。
-- **Logic Pro、Ableton Live** 用 [Mac AU](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.22/41serum-lab-1.9.22-Mac-AU.zip)。
+- **Cubase** 用 [Mac VST3 Beta](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.25/41serum-lab-1.9.25-Mac-VST3.zip)。已通过 Cubase 12、14 自带扫描器检查，尚未完成完整工程测试。支持拖入文件，暂不支持直接录轨。
+- **Logic Pro、Ableton Live** 用 [Mac AU](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.25/41serum-lab-1.9.25-Mac-AU.zip)。
 
 需要 Apple 芯片、macOS 14 或更高版本、原生模式宿主和已授权的 Serum 2 AU。Cubase 演奏还需要 Serum 2 VST3。两个版本均为本地签名测试包，未经过 Apple 公证，若系统阻止安装请停止操作。
 
