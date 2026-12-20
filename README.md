@@ -1,10 +1,23 @@
-# 41serum lab · Mac 1.9.14
+# 41serum lab · Mac 与 Windows 1.9.14
 
 **41serum lab 可以从音频采样中提取音色特征，在 Serum 2 中重建相近的音色，并导出可编辑的预置。**
 
 拖入一段采样，就能生成 Serum 2 预置和配套 MIDI。你可以试听不同版本、比较相似度，再用自己的旋律演奏这个音色。
 
 [免登录下载页](https://github.com/chensy411/41serum-lab-downloads/releases/tag/v1.9.14) · 展开 Assets，选择对应 ZIP。Source code 仅为本下载页资料。
+
+## Windows · Cubase 离线工具
+
+[下载 Windows 中文试用包](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.14/41serum-lab-1.9.14-Windows-Cubase.zip)
+
+1. 右键 ZIP → 全部解压，用 Edge 或 Chrome 打开 41serum-lab.html，点「一键试用 Bass」。
+2. 在 5 组结果中下载同一行的预置和 MIDI。也可以拖入自己的 WAV。
+3. 在 Cubase 添加 Serum 2 VST3 乐器轨，加载预置并拖入 MIDI。练习音用 120 BPM。
+4. 把演奏结果导出为 WAV，回到网页「成品复查」评分。包内 00-Start.txt 有完整说明。
+
+Windows 版在浏览器本地运行，暂不提供 Windows 原生 VST3。已通过 Mac 上的 Chrome 网页测试，尚未在 Windows Cubase 实机验证。
+
+## Mac · 原生插件
 
 - **Cubase** 用 [Mac VST3 Beta](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.14/41serum-lab-1.9.14-Mac-VST3-Beta.zip)。已通过 Cubase 12、14 自带扫描器检查，尚未完成完整工程测试。支持拖入文件，暂不支持直接录轨。
 - **Logic Pro、Ableton Live** 用 [Mac AU](https://github.com/chensy411/41serum-lab-downloads/releases/download/v1.9.14/41serum-lab-1.9.14-Mac-AU.zip)。已通过本机 AU 验证。
